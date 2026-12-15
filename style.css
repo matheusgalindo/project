@@ -1,0 +1,201 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: 100vw;
+  height: 100vh;
+}
+
+header {
+  margin: 47px 0 0 42px;
+}
+
+.link-header {
+  text-decoration: none;
+  margin-right: 32px;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  letter-spacing: 0.88px;
+  color: #17233d;
+  cursor: pointer;
+}
+
+.link-header:hover {
+  color: #6fbf44;
+}
+
+.link-header:active {
+  opacity: 0.6;
+}
+
+.box-button-header {
+  display: inline-block;
+}
+
+.button-header {
+  width: 124px;
+  height: 51px;
+  background: rgba(76, 181, 56, 1);
+  border-radius: 10.5px;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 1px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.button-header:hover {
+  opacity: 0.8;
+}
+
+.button-header:active {
+  background: rgb(49, 122, 34);
+}
+
+.box-image {
+  display: inline-block;
+  position: relative;
+  width: 50%;
+  height: 100%;
+}
+
+.image-company {
+  margin: 246px 0 0 121px;
+}
+
+section {
+  display: inline-block;
+  width: 50%;
+  height: 100%;
+  margin: 342px 0 0 84px;
+  position: absolute;
+}
+
+h1 {
+  width: 582px;
+  font-size: 62px;
+  font-weight: 700;
+  line-height: 72px;
+  letter-spacing: 0.6px;
+  color: rgba(22, 26, 73, 1);
+}
+
+p {
+  width: 493px;
+  margin: 47px 0 89px 0;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 33px;
+  letter-spacing: 0.5px;
+  text-align: left;
+  color: #4b505a;
+}
+
+.link-main {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 1px;
+  color: #6fbf44;
+  cursor: pointer;
+}
+
+.link-main:hover {
+  color: #17233d;
+}
+
+.link-main:active {
+  opacity: 0.6;
+}
+
+@media screen and (max-width: 1260px) {
+  main {
+    display: grid;
+  }
+
+  .box-image {
+    display: block;
+    width: 100%;
+    position: static;
+    order: 2;
+    margin: 0;
+  }
+
+  .image-company {
+    margin: 0;
+    display: block;
+  }
+
+  section {
+    width: 100%;
+    display: block;
+    position: static;
+    order: 1;
+    margin: 0;
+  }
+
+  h1 {
+    margin: 150px auto 0 auto;
+    text-align: center;
+  }
+
+  p {
+    margin: 47px auto 89px auto;
+    text-align: center;
+    width: 500px;
+  }
+
+  .link-main {
+    text-align: center;
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 60px;
+    font-size: 20px;
+  }
+
+  .image-company {
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .image-company {
+    max-width: 90%;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  header {
+    margin: 0;
+  }
+
+  .link-header {
+    display: none;
+  }
+
+  .box-button-header {
+    width: 100%;
+  }
+
+  .button-header {
+    position: relative;
+    top: 35px;
+    left: 425px;
+  }
+
+  h1 {
+  font-size: 52px;
+  line-height: 62px;
+  }
+}
